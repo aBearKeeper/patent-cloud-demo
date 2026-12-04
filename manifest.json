@@ -6,11 +6,11 @@
   "missing_titles": 46,
   "sha256": {
     "style.css": "b5095e373923d6dab726b634b69bf06c94d15a438ce63f2c99704c759bf4729a",
-    "index.html": "0abb50363aaff3424e4365bbe443d087935ed74a02e38e57b3b10ea808c0fd85",
+    "index.html": "4e3164d45d1b86981c57856a8b498c186b010d14f23a4e9fdf7c7cca145e2540",
     "cloud-view.js": "cb42e1cf85d92176bdecab32487db2b195a2e719fd14c86895200c7b0bf7a88b",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "cloud-demo.js": "8f862a3e695ad310c7c188c060b7876035305c9d720a99e445b1ccdf402e8252",
-    "README.md": "c8719a7d7d0b7aacb83cfae965c0fa6117a0de435b5fe87fc6d8e5f80b3ecbd4",
+    "cloud-demo.js": "15eff70b2bc8ce7af23d843138a74be1c96b1c572058ea73d609b9f9b98600cc",
+    "README.md": "3a1dfcc82fdb5f6291d19436345247e49aec013370c52cc7655a579f6b819d66",
     "data.js": "a75f09d794e656327183ada39d5e20809697839badecc3eda9abe0c456bd76c8"
   }
 }

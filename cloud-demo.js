@@ -52,7 +52,7 @@
     if(pinned){const p=view.projected.find(p=>p.point.data.id===pinned.id);showTooltip({data:pinned,x:p.x,y:p.y});}else tooltip.hidden=true;
     view.schedule();
   },hover:hit=>{pinned=null;view.selected=null;showTooltip(hit);},change:()=>{}});
-  view.setPoints(data.points,'3d');view.manuallyRotated=true;view.resize();
+  view.setPoints(data.points,'3d');view.manuallyRotated=false;view.resize();
   const total=data.points.length;
   function summary(){const count=data.points.filter(p=>active.has(p.section)).length;document.getElementById('summary').textContent=count.toLocaleString()+' 件专利 · '+new Set(data.points.filter(p=>active.has(p.section)).map(p=>p.section)).size+' 个 IPC 技术领域';document.getElementById('empty').hidden=count>0;}
   const legend=document.getElementById('legend');
