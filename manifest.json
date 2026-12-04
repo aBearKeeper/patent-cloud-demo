@@ -1,0 +1,16 @@
+{
+  "snapshot": "dd6bf17b3fe34ef99aed13117bee1d55",
+  "count": 6187,
+  "dimensions": 3,
+  "coordinates": "Existing saved 3D projection; unchanged",
+  "missing_titles": 46,
+  "sha256": {
+    "style.css": "b5095e373923d6dab726b634b69bf06c94d15a438ce63f2c99704c759bf4729a",
+    "index.html": "0abb50363aaff3424e4365bbe443d087935ed74a02e38e57b3b10ea808c0fd85",
+    "cloud-view.js": "cb42e1cf85d92176bdecab32487db2b195a2e719fd14c86895200c7b0bf7a88b",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cloud-demo.js": "8f862a3e695ad310c7c188c060b7876035305c9d720a99e445b1ccdf402e8252",
+    "README.md": "c8719a7d7d0b7aacb83cfae965c0fa6117a0de435b5fe87fc6d8e5f80b3ecbd4",
+    "data.js": "a75f09d794e656327183ada39d5e20809697839badecc3eda9abe0c456bd76c8"
+  }
+}
