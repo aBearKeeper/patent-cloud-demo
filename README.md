@@ -14,4 +14,6 @@ GitHub Pages：选择 `main` 分支、`/(root)`，以静态网页发布。
 
 浏览器可直接打开 `index.html`。WPS 内嵌展示使用上述在线网址，并须在放映电脑上允许加载该网址。
 
+PowerPoint 内嵌展示使用 `powerpoint-content.html` 和 `patent-cloud-manifest.xml`。这是 Office 内容加载项；首次使用需注册 manifest，再打开包含对应加载项引用的 PPTX。网页只显示点云，不读取或修改演示文稿内容，配置权限为 `Restricted`。
+
 数据快照：`dd6bf17b3fe34ef99aed13117bee1d55`。其中 46 件专利未提供名称，悬停时仍显示其专利编号。
